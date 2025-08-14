@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yash Patel - Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f4f8;
+      color: #333;
+    }
+
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2.5rem; }
+    header p { font-size: 1.2rem; margin-top: 10px; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    .section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #0f172a;
+    }
+
+    .about p, .contact p, .about ul {
+      font-size: 1.1rem;
+      margin: 10px 0;
+    }
+
+    .about ul { list-style: disc; padding-left: 20px; }
+
+    .project {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background: #0f172a;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      background: #38bdf8;
+      color: #000;
+      padding: 10px 20px;
+      border-radius: 5px;
+      display: inline-block;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #0ea5e9;
+    }
+
+    @media screen and (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Yash Patel</h1>
+    <p>Web Developer | UI/UX Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="section about" id="about">
+    <h2>About Me</h2>
+    <p>Hi! I’m Yash Patel, a passionate web developer who loves building clean and user-friendly websites using HTML, CSS, JavaScript, and modern UI/UX techniques.</p>
+    <ul>
+      <li><strong>Education:</strong> B.Tech in Computer Engineering</li>
+      <li><strong>Experience:</strong> 1+ years in web development</li>
+      <li><strong>Skills:</strong> HTML5, CSS3, JavaScript, PHP, MySQL</li>
+      <li><strong>Tools:</strong> VS Code, Git, Figma</li>
+    </ul>
+  </section>
+
+  <section class="section" id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>Tic-Tac-Toe Game</h3>
+      <p>Built a fun and interactive tic-tac-toe game using HTML, CSS, and JavaScript. Includes player turns and win logic.</p>
+    </div>
+
+    <div class="project">
+      <h3>Hostel Management System</h3>
+      <p>Developed using PHP and MySQL to manage student registration, room assignments, and fee tracking for a hostel.</p>
+    </div>
+
+    <div class="project">
+      <h3>Student Registration Form</h3>
+      <p>Responsive form to collect student details with validation. Technologies used: HTML5, CSS3, JavaScript.</p>
+    </div>
+
+    <a href="#contact" class="btn">Get in Touch</a>
+  </section>
+
+  <section class="section contact" id="contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> yash.patel@example.com</p>
+    <p><strong>LinkedIn:</strong> linkedin.com/in/yashpatel</p>
+    <p><strong>GitHub:</strong> github.com/yashpatel</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Yash Patel | All rights reserved</p>
+  </footer>
+
+</body>
+</html>
